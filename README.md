@@ -6,9 +6,6 @@ A calm, clean Firefox theme. It starts from the [Helium](https://github.com/impu
 
 Named after argon, the noble gas: its name is Greek for *idle*, and it glows blue-violet.
 
-TODO list:
-- Customize the hamburger menu more
-
 **[Features](#features)** · **[Install](#install)** · **[Firefox Compact](#recommended-firefox-compact)** · **[Customize](#customize)** · **[Notes](#notes)** · **[Credits](#credits)**
 
 <p align="center">

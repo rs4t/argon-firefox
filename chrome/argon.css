@@ -21,7 +21,7 @@
   --h-bar: 28px;             /* address bar, buttons and tabs are all 28px tall */
   --h-radius: 8px;           /* address bar, tabs, page corners */
   --h-tab-slot: 201px;       /* tab pitch; background is 197px with a 4px gap */
-  --h-caption-width: 138px;  /* Windows minimise / maximise / close */
+  --h-caption-width: 108px;  /* Windows minimise / maximise / close: 3 x 36px */
   --h-url-font: 14px;
   --h-tab-font: 12px;
 }
@@ -128,7 +128,7 @@
 #nav-bar {
   min-height: calc(var(--h-bar) + 2 * var(--h-pad)) !important;
   max-height: calc(var(--h-bar) + 2 * var(--h-pad)) !important;
-  padding: 0 143px 0 5px !important;      /* ⋮ ends 5.5px before the window buttons */
+  padding: 0 calc(var(--h-caption-width) + 5px) 0 5px !important;   /* ⋮ ends 5px before the window buttons */
   -moz-window-dragging: drag !important;
 }
 /* Helium buttons: 28x28, 30.5px apart */
@@ -194,10 +194,28 @@
   visibility: visible !important;
   z-index: 2 !important;
 }
-.titlebar-button { background: transparent !important; padding-inline: 17.75px !important; }   /* 45.5px wide, like Helium */
-.titlebar-button:hover { background: var(--h-hover) !important; }
-.titlebar-close:hover { background: #c42b1c !important; }
-.titlebar-button > .toolbarbutton-icon { stroke: var(--h-fg2) !important; }
+/* Compact window buttons: 36px wide, and the hover is a rounded square like
+   the toolbar buttons instead of a full-height block. The button itself still
+   reaches the window edge, so the very corner still closes the window.
+   Firefox draws the symbols with the Segoe Fluent Icons font in ::before. */
+.titlebar-button {
+  background: transparent !important;
+  padding: 0 !important;
+  width: calc(var(--h-caption-width) / 3) !important;
+  justify-content: center !important;
+  align-items: center !important;
+  color: var(--h-fg2) !important;
+}
+.titlebar-button::before {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: var(--h-bar) !important;
+  height: var(--h-bar) !important;
+  border-radius: var(--h-radius) !important;
+}
+.titlebar-button:hover::before { background: var(--h-hover) !important; color: var(--h-accent) !important; }
+.titlebar-close:hover::before  { background: #c42b1c !important; color: #fff !important; }
 
 /* Hide things Helium doesn't show */
 #alltabs-button, #firefox-view-button, #ipprotection-button, #sidebar-button,
@@ -470,7 +488,6 @@ toolbar .toolbarbutton-1:not([disabled]):hover,
 }
 #PersonalToolbar .bookmark-item:hover { color: var(--h-accent) !important; }
 #PersonalToolbar .bookmark-item:hover .toolbarbutton-icon { fill: var(--h-accent) !important; }
-.titlebar-button:not(.titlebar-close):hover > .toolbarbutton-icon { stroke: var(--h-accent) !important; }
 /* Recolourable versions of the custom icons (+, ⋮, sliders): drawn as a mask
    filled with the icon colour, so hover can turn them accent-coloured */
 :root {

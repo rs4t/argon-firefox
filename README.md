@@ -12,7 +12,7 @@ TODO list:
 **[Features](#features)** · **[Install](#install)** · **[Firefox Compact](#recommended-firefox-compact)** · **[Customize](#customize)** · **[Notes](#notes)** · **[Credits](#credits)**
 
 <p align="center">
-  <img src="screenshots/argon.webp" alt="Firefox with Argon: Helium's clean toolbar and the menu open, with Chromium-style icons on every row">
+  <img src="screenshots/argon.webp" alt="Firefox with Argon in the Compact layout: back, reload, address bar, tabs and extensions in one slim row">
 </p>
 
 > [!TIP]

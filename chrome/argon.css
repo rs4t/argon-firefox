@@ -1154,6 +1154,20 @@ tooltip {
   background-color: var(--h-accent) !important;
 }
 
+/* A finished download pulses the button once in your accent: it swells a
+   little and an accent ring fades out around it */
+@media (prefers-reduced-motion: no-preference) {
+  #downloads-button[notification="finish"] > .toolbarbutton-badge-stack {
+    border-radius: 50% !important;
+    animation: h-download-done 0.6s cubic-bezier(0.2, 0, 0, 1) !important;
+  }
+}
+@keyframes h-download-done {
+  0%   { transform: scale(1);    box-shadow: 0 0 0 0 color-mix(in srgb, var(--h-accent) 60%, transparent); }
+  35%  { transform: scale(1.15); }
+  100% { transform: scale(1);    box-shadow: 0 0 0 10px transparent; }
+}
+
 /* Bookmark star in the address bar: outline, filled in your accent when bookmarked */
 #star-button {
   list-style-image: none !important;

@@ -17,3 +17,6 @@ user_pref("gfx.webrender.all", true);
 user_pref("widget.non-native-theme.scrollbar.style", 5);
 user_pref("widget.windows.overlay-scrollbars.enabled", true);
 user_pref("widget.non-native-theme.win11.scrollbar.force-overlay-style", true);
+
+// No "Ask an AI Chatbot" in the right-click menu (the chatbot sidebar stays)
+user_pref("browser.ml.chat.menu", false);

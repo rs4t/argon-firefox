@@ -1238,9 +1238,13 @@ tooltip {
 :is(#appMenu-create-profile-button, #appMenu-new-tab-button2, #appMenu-new-window-button2, #appMenu-new-private-window-button2, #appMenu-history-button, #appMenu-bookmarks-button, #appMenu-tab-groups-button, #appMenu-downloads-button, #appMenu-passwords-button, #appMenu-extensions-themes-button, #appMenu-unified-extensions-button, #appMenu-print-button2, #appMenu-save-file-button2, #appMenu-translate-button, #appMenu-find-button2, #appMenu-settings-button, #appMenu-more-button2, #appMenu-help-button2, #appMenu-quit-button2)[disabled] > .toolbarbutton-icon { opacity: .45 !important; }
 
 /* ==========================================================================
-   Page right-click menu: "Send to Device" is hidden.
+   Right-click menus: no "Send to Device" / "Send Link to Device", and no
+   Smart Window rows. ("Ask an AI Chatbot" is turned off in user.js, so
+   Firefox tidies the separators around it.)
    ========================================================================== */
-#context-sendpagetodevice, #context-sep-sendpagetodevice { display: none !important; }
+#context-sendpagetodevice, #context-sep-sendpagetodevice,
+#context-sendlinktodevice, #context-sep-sendlinktodevice,
+#context-openlinksmartwindow, #context-create-aitab { display: none !important; }
 
 /* ==========================================================================
    Extensions panel as a compact icon grid: always 4 columns of 44px

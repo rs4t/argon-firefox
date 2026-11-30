@@ -1238,6 +1238,11 @@ tooltip {
 :is(#appMenu-create-profile-button, #appMenu-new-tab-button2, #appMenu-new-window-button2, #appMenu-new-private-window-button2, #appMenu-history-button, #appMenu-bookmarks-button, #appMenu-tab-groups-button, #appMenu-downloads-button, #appMenu-passwords-button, #appMenu-extensions-themes-button, #appMenu-unified-extensions-button, #appMenu-print-button2, #appMenu-save-file-button2, #appMenu-translate-button, #appMenu-find-button2, #appMenu-settings-button, #appMenu-more-button2, #appMenu-help-button2, #appMenu-quit-button2)[disabled] > .toolbarbutton-icon { opacity: .45 !important; }
 
 /* ==========================================================================
+   Page right-click menu: "Send to Device" is hidden.
+   ========================================================================== */
+#context-sendpagetodevice, #context-sep-sendpagetodevice { display: none !important; }
+
+/* ==========================================================================
    Extensions panel as a compact icon grid: always 4 columns of 44px
    tiles, as many rows as needed. Hovering an icon shows Firefox's own tooltip with the name.
    Right-click an icon for its menu (manage, pin, remove), which replaces

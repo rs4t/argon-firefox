@@ -25,12 +25,12 @@ TODO list:
 | Helium | **Layout** | One row with the nav buttons, a wide address bar, `+`, extensions and the menu. Tabs show in a second row only with 2+ tabs |
 | Helium | **Sizes** | 28px bar and buttons, 3px spacing, 197px tabs with 8px corners, page inset with rounded corners |
 | Helium | **Colors** | Helium's dark and light palette, following your Windows setting |
-| Helium | **Icons** | Chromium's own icons on the toolbar and in the menu, with Helium's round hover |
 | Helium | **Address bar** | Centered URL, a lock on the left, the star on the right, a compact results list |
 | Helium | **Loading bar** | A thin glowing line along the bottom of the address bar while a page loads |
 | Helium | **Popups** | Menus, panels, prompts, the notification bar, the find bar and tooltips in Helium's style |
 | Helium | **Scrollbars** | Thin overlay scrollbars that only show while scrolling |
 | Argon | **Accent color** | Your Windows accent (it can follow your wallpaper), brightened so it stays readable |
+| Argon | **Icons** | Google's [Material Symbols](https://fonts.google.com/icons) (the family Helium's icons come from) at a bolder weight, on the toolbar and in the menu, with Helium's round hover |
 | Argon | **Bookmarks bar** | Hidden until you hover the toolbar (*Only Show on New Tab* mode) |
 | Argon | **Extensions panel** | A compact grid of icons, 4 per row. Right-click an icon for its menu |
 | Argon | **Fullscreen pill** | A small rounded warning instead of Firefox's big banner |
@@ -105,7 +105,7 @@ For a fixed accent color instead of your Windows one, search for `--h-accent-raw
 
 - [**Helium**](https://github.com/imputnet/helium) by imput: the main inspiration. Its layout, sizes, colors, progress bar, info bar and find bar values come from its source.
 - [**Latin Accent Plus**](https://github.com/rs4t/latin-accent-plus) (my other theme): the accent color, bookmarks reveal, fullscreen pill and animations. It's based on [**Latin Accent**](https://github.com/Acercandr0/Latin-Accent) by Acercandr0.
-- [**Chromium**](https://chromium.googlesource.com/chromium/src) (BSD license): the toolbar and menu icons, from its "Chrome Refresh" icon set.
+- [**Material Symbols**](https://github.com/google/material-design-icons) by Google (Apache 2.0 license): the toolbar and menu icons.
 
 ## License
 
